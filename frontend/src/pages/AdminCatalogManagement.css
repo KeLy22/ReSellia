@@ -1,0 +1,422 @@
+/* Admin Catalog Management - Standardized Layout & Filters */
+
+.acm-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  box-sizing: border-box;
+  color: #f1f5f9;
+  font-family: inherit;
+}
+
+/* Header Bar */
+.acm-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.acm-header-title h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 6px 0;
+  letter-spacing: -0.3px;
+}
+
+.acm-header-title p {
+  font-size: 14px;
+  color: #94a3b8;
+  margin: 0;
+}
+
+.acm-add-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: linear-gradient(135deg, #d8a52d 0%, #b8860b 100%);
+  color: #0b0e17;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 12px rgba(216, 165, 45, 0.25);
+}
+
+.acm-add-btn:hover {
+  background: linear-gradient(135deg, #e5b338 0%, #c49214 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(216, 165, 45, 0.35);
+}
+
+/* Control Row: Search Field, Brand Dropdown & Status Dropdown in One Row */
+.acm-control-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.acm-search-controls {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  width: 100%;
+}
+
+.acm-search-wrap {
+  position: relative;
+  min-width: 220px;
+}
+
+.acm-search-icon {
+  position: absolute;
+  left: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #64748b;
+  font-size: 15px;
+  pointer-events: none;
+}
+
+.acm-search-input {
+  width: 100%;
+  box-sizing: border-box;
+  background: #0d0d12;
+  border: 1px solid #1c1c24;
+  border-radius: 8px;
+  padding: 10px 36px 10px 36px;
+  color: #f8fafc;
+  font-size: 14px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.acm-search-input::placeholder {
+  color: #64748b;
+}
+
+.acm-search-input:focus {
+  outline: none;
+  border-color: #d8a52d;
+  box-shadow: 0 0 0 3px rgba(216, 165, 45, 0.15);
+}
+
+.acm-search-clear {
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #64748b;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* Page-Specific Dropdown */
+.acm-select-dropdown {
+  background: #0d0d12;
+  border: 1px solid #1c1c24;
+  border-radius: 8px;
+  padding: 10px 34px 10px 14px;
+  color: #cbd5e1;
+  font-size: 14px;
+  cursor: pointer;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2394a3b8' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 12px center;
+  background-size: 14px;
+  min-width: 170px;
+  transition: border-color 0.2s ease;
+}
+
+.acm-select-dropdown:focus {
+  outline: none;
+  border-color: #d8a52d;
+}
+
+/* Table Card */
+.acm-table-card {
+  background: #0d0d12;
+  border: 1px solid #1c1c24;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+}
+
+.acm-table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.acm-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+
+.acm-table th {
+  background: #050508;
+  color: #d4af37;
+  font-weight: 600;
+  font-size: 13.5px;
+  padding: 16px 20px;
+  border-bottom: 1px solid #1c1c24;
+  white-space: nowrap;
+}
+
+.acm-table td {
+  padding: 16px 20px;
+  border-bottom: 1px solid #16161c;
+  color: #e2e8f0;
+  vertical-align: middle;
+}
+
+.acm-table tbody tr {
+  transition: background 0.15s ease;
+}
+
+.acm-table tbody tr:hover {
+  background: #13131a;
+}
+
+.acm-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Icon Cell Box */
+.acm-icon-box {
+  width: 48px;
+  height: 48px;
+  border-radius: 10px;
+  background: #050508;
+  border: 1px solid #1c1c24;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  font-size: 22px;
+  color: #d8a52d;
+  flex-shrink: 0;
+}
+
+.acm-icon-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.acm-item-title {
+  font-weight: 600;
+  color: #ffffff;
+  font-size: 15px;
+}
+
+.acm-item-slug {
+  font-family: monospace;
+  color: #94a3b8;
+  font-size: 13.5px;
+}
+
+.acm-item-val {
+  color: #cbd5e1;
+  font-size: 14px;
+}
+
+/* Status Badges */
+.acm-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 12.5px;
+  font-weight: 600;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+
+.acm-status-active {
+  background: rgba(34, 197, 94, 0.12);
+  color: #34d399;
+  border: 1px solid rgba(34, 197, 94, 0.25);
+}
+
+.acm-status-inactive {
+  background: rgba(239, 68, 68, 0.12);
+  color: #f87171;
+  border: 1px solid rgba(239, 68, 68, 0.25);
+}
+
+/* Action Buttons */
+.acm-actions-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: flex-end;
+}
+
+.acm-btn-edit {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  background: #13131a;
+  border: 1px solid #1c1c24;
+  color: #d4af37;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.acm-btn-edit:hover {
+  background: #181822;
+  color: #ffd700;
+  border-color: rgba(216, 165, 45, 0.5);
+}
+
+.acm-btn-delete {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 14px;
+  border-radius: 8px;
+  background: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  color: #f87171;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.acm-btn-delete:hover {
+  background: rgba(239, 68, 68, 0.22);
+  border-color: rgba(239, 68, 68, 0.45);
+  color: #ef4444;
+}
+
+.acm-empty-state {
+  text-align: center;
+  padding: 48px 20px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+/* Pagination Footer */
+.acm-pagination-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 20px;
+  background: #0d0d12;
+  border-top: 1px solid #16161c;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.acm-showing-text {
+  font-size: 13.5px;
+  color: #8b949e;
+}
+
+.acm-pagination-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.acm-page-btn {
+  min-width: 36px;
+  height: 36px;
+  padding: 0 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: #13131a;
+  border: 1px solid #1c1c24;
+  border-radius: 6px;
+  color: #cbd5e1;
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.acm-page-btn:hover:not(:disabled) {
+  background: #181822;
+  color: #ffffff;
+  border-color: #3b466d;
+}
+
+.acm-page-btn.active {
+  background: #d8a52d;
+  border-color: #d8a52d;
+  color: #0b0e17;
+  font-weight: 700;
+}
+
+.acm-page-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+
+/* Light Theme overrides */
+.dashboard-theme-light .acm-table-card,
+.dashboard-theme-light .acm-search-input,
+.dashboard-theme-light .acm-select-dropdown,
+.dashboard-theme-light .acm-pagination-bar {
+  background: #ffffff;
+  border-color: #ded6ca;
+  color: #0b0e17;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+.dashboard-theme-light .acm-header-title h1,
+.dashboard-theme-light .acm-item-title {
+  color: #0b0e17;
+}
+.dashboard-theme-light .acm-header-title p,
+.dashboard-theme-light .acm-item-slug,
+.dashboard-theme-light .acm-item-val,
+.dashboard-theme-light .acm-showing-text {
+  color: #5a5a66;
+}
+.dashboard-theme-light .acm-table th {
+  background: #fbf9f5;
+  border-bottom-color: #ded6ca;
+  color: #b8860b;
+}
+.dashboard-theme-light .acm-table td {
+  border-bottom-color: #f1ebd8;
+  color: #0b0e17;
+}
+.dashboard-theme-light .acm-table tbody tr:hover {
+  background: #fcfbf8;
+}
+.dashboard-theme-light .acm-icon-box {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+}
+.dashboard-theme-light .acm-btn-edit {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  color: #b8860b;
+}
+.dashboard-theme-light .acm-page-btn {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  color: #0b0e17;
+}

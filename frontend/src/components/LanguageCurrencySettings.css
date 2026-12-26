@@ -1,0 +1,653 @@
+.lc-settings-container {
+  background-color: #1a1b23;
+  /* Dark background matching the screenshot */
+  border-radius: 8px;
+  overflow: hidden;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #fff;
+  border: 1px solid #2a2d36;
+}
+
+.lc-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px;
+  border-bottom: 1px solid #2a2d36;
+}
+
+.lc-header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.lc-header-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(253, 192, 43, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fdc02b;
+}
+
+.lc-header-icon svg {
+  width: 24px;
+  height: 24px;
+}
+
+.lc-header-text h2 {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+  color: #fff;
+}
+
+.lc-header-text p {
+  font-size: 13px;
+  color: #a0a4b0;
+  margin: 0;
+}
+
+.lc-btn {
+  display: flex;
+  align-items: center;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-family: inherit;
+}
+
+.lc-btn-outline {
+  background: transparent;
+  border: 1px solid #fdc02b;
+  color: #fdc02b;
+}
+
+.lc-btn-outline:hover {
+  background: rgba(253, 192, 43, 0.1);
+}
+
+.lc-btn-ghost {
+  background: transparent;
+  border: 1px solid #3e424f;
+  color: #d1d5db;
+}
+
+.lc-btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: #575a66;
+}
+
+.lc-btn-primary {
+  background: #fdc02b;
+  color: #1a1b23;
+  border: 1px solid #fdc02b;
+}
+
+.lc-btn-primary:hover {
+  background: #e5ac24;
+}
+
+.lc-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.lc-list-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 24px;
+  border-bottom: 1px solid #2a2d36;
+}
+
+.lc-list-item:last-child {
+  border-bottom: none;
+}
+
+.lc-item-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex: 1;
+}
+
+.lc-item-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid #2a2d36;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fdc02b;
+  flex-shrink: 0;
+}
+
+.lc-item-icon svg {
+  width: 20px;
+  height: 20px;
+}
+
+.lc-item-text h3 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  margin: 0 0 4px 0;
+}
+
+.lc-item-text p {
+  font-size: 13px;
+  color: #a0a4b0;
+  margin: 0;
+}
+
+.lc-item-right {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+  min-width: 300px;
+}
+
+.lc-value-text {
+  font-size: 14px;
+  font-weight: 500;
+  color: #fdc02b;
+}
+
+.lc-faux-select {
+  width: 100%;
+  max-width: 450px;
+  background: #1a1b23;
+  border: 1px solid #3e424f;
+  border-radius: 6px;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.lc-faux-select:hover {
+  border-color: #575a66;
+}
+
+.lc-tag-selected {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #fff;
+}
+
+.lc-faux-select.multi {
+  padding: 6px 12px;
+}
+
+.lc-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.lc-tag {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #2a2d36;
+  border-radius: 4px;
+  padding: 4px 8px;
+  font-size: 12px;
+  color: #d1d5db;
+}
+
+.lc-tag i {
+  font-style: normal;
+  color: #888;
+  cursor: pointer;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.lc-tag i:hover {
+  color: #fff;
+}
+
+.lc-footer {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 24px;
+  border-top: 1px solid #2a2d36;
+}
+
+.notification-toast {
+  padding: 12px 24px;
+  text-align: center;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.notification-toast.success {
+  background: rgba(34, 197, 94, 0.1);
+  color: #22c55e;
+  border-bottom: 1px solid rgba(34, 197, 94, 0.2);
+}
+
+/* User Mode Styles */
+.user-mode-simple {
+  max-width: 600px;
+}
+
+.lc-user-form {
+  padding: 24px;
+}
+
+.lc-user-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.lc-user-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.lc-user-icon {
+  font-size: 16px;
+}
+
+.lc-user-select-wrap {
+  position: relative;
+  width: 100%;
+}
+
+.lc-user-select {
+  width: 100%;
+  appearance: none;
+  background: #1a1b23;
+  border: 1px solid #3e424f;
+  border-radius: 6px;
+  padding: 10px 14px;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+  outline: none;
+}
+
+.lc-user-select:focus {
+  border-color: #fdc02b;
+}
+
+.lc-user-currency-note {
+  font-size: 12px;
+  color: #a0a4b0;
+  margin: 4px 0 0 0;
+}
+
+.lc-btn-success {
+  background: #22c55e;
+  color: #fff;
+  border: 1px solid #22c55e;
+}
+
+/* ===== Light Mode Theme Overrides ===== */
+.dashboard-theme-light .lc-settings-container,
+.sd-theme-light .lc-settings-container {
+  background-color: #ffffff;
+  color: #1e293b;
+  border-color: #e2e8f0;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-theme-light .lc-header,
+.sd-theme-light .lc-header {
+  border-bottom-color: #f1f5f9;
+  background: #f8fafc;
+}
+
+.dashboard-theme-light .lc-header-text h2,
+.sd-theme-light .lc-header-text h2 {
+  color: #0f172a;
+}
+
+.dashboard-theme-light .lc-header-text p,
+.sd-theme-light .lc-header-text p {
+  color: #64748b;
+}
+
+.dashboard-theme-light .lc-list-item,
+.sd-theme-light .lc-list-item {
+  border-bottom-color: #f1f5f9;
+}
+
+.dashboard-theme-light .lc-item-icon,
+.sd-theme-light .lc-item-icon {
+  background: #f1f5f9;
+  border-color: #e2e8f0;
+  color: #d97706;
+}
+
+.dashboard-theme-light .lc-item-text h3,
+.sd-theme-light .lc-item-text h3 {
+  color: #0f172a;
+}
+
+.dashboard-theme-light .lc-item-text p,
+.sd-theme-light .lc-item-text p {
+  color: #64748b;
+}
+
+.dashboard-theme-light .lc-faux-select,
+.sd-theme-light .lc-faux-select {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  color: #0f172a;
+}
+
+.dashboard-theme-light .lc-faux-select:hover,
+.sd-theme-light .lc-faux-select:hover {
+  border-color: #94a3b8;
+}
+
+.dashboard-theme-light .lc-faux-select select,
+.sd-theme-light .lc-faux-select select,
+.dashboard-theme-light .lc-faux-select input,
+.sd-theme-light .lc-faux-select input,
+.dashboard-theme-light .lc-faux-select textarea,
+.sd-theme-light .lc-faux-select textarea {
+  color: #0f172a !important;
+  background-color: transparent !important;
+}
+
+.dashboard-theme-light .lc-faux-select select option,
+.sd-theme-light .lc-faux-select select option {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+.dashboard-theme-light .lc-tag-selected,
+.sd-theme-light .lc-tag-selected {
+  color: #0f172a;
+}
+
+.dashboard-theme-light .lc-tag,
+.sd-theme-light .lc-tag {
+  background: #e2e8f0;
+  color: #1e293b;
+}
+
+.dashboard-theme-light .lc-tag i,
+.sd-theme-light .lc-tag i {
+  color: #64748b;
+}
+
+.dashboard-theme-light .lc-footer,
+.sd-theme-light .lc-footer {
+  border-top-color: #f1f5f9;
+  background: #f8fafc;
+}
+
+.dashboard-theme-light .lc-user-label,
+.sd-theme-light .lc-user-label {
+  color: #0f172a;
+}
+
+.dashboard-theme-light .lc-user-select,
+.sd-theme-light .lc-user-select {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  color: #0f172a;
+}
+
+.dashboard-theme-light .lc-user-select option,
+.sd-theme-light .lc-user-select option {
+  background-color: #ffffff;
+  color: #0f172a;
+}
+
+.dashboard-theme-light .lc-user-currency-note,
+.sd-theme-light .lc-user-currency-note {
+  color: #64748b;
+}
+
+.dashboard-theme-light .lc-btn-ghost,
+.sd-theme-light .lc-btn-ghost {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  color: #334155;
+}
+
+.dashboard-theme-light .lc-btn-ghost:hover,
+.sd-theme-light .lc-btn-ghost:hover {
+  background: #f1f5f9;
+  border-color: #94a3b8;
+}
+
+.dashboard-theme-light .lc-btn-outline,
+.sd-theme-light .lc-btn-outline {
+  background: #ffffff;
+  border-color: #d97706;
+  color: #b45309;
+}
+
+.dashboard-theme-light .lc-btn-outline:hover,
+.sd-theme-light .lc-btn-outline:hover {
+  background: rgba(217, 119, 6, 0.08);
+}
+
+/* ─── Unified Header Action Buttons ────────────────────────────────────────── */
+.lc-btn-edit-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: transparent;
+  color: #c8953f;
+  border: 1px solid #c8953f;
+  padding: 9px 18px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+  height: 40px;
+  box-sizing: border-box;
+}
+
+.lc-btn-edit-gold:hover {
+  background: rgba(200, 149, 63, 0.1);
+  transform: translateY(-1px);
+}
+
+.lc-btn-edit-gold:active {
+  transform: translateY(0);
+}
+
+.lc-btn-edit-gold svg {
+  width: 15px;
+  height: 15px;
+}
+
+.lc-btn-save-gold {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #c8953f;
+  color: #0f1218;
+  border: none;
+  padding: 9px 18px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+  height: 40px;
+  box-sizing: border-box;
+}
+
+.lc-btn-save-gold:hover {
+  background: #d4a24c;
+  transform: translateY(-1px);
+}
+
+.lc-btn-save-gold:active {
+  transform: translateY(0);
+}
+
+.lc-btn-save-gold:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.lc-btn-save-gold svg {
+  width: 15px;
+  height: 15px;
+}
+
+.lc-btn-cancel-ghost {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background: transparent;
+  color: #a0a4b0;
+  border: 1px solid #23262e;
+  padding: 9px 16px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+  height: 40px;
+  box-sizing: border-box;
+}
+
+.lc-btn-cancel-ghost:hover {
+  background: rgba(255, 255, 255, 0.05);
+  color: #ffffff;
+  border-color: #3e424f;
+}
+
+.lc-btn-cancel-ghost:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Currency Input Box (matching reference image) */
+.lc-currency-input-wrap {
+  display: inline-flex;
+  align-items: center;
+  background: #0b0c10;
+  border: 1px solid #23262e;
+  border-radius: 8px;
+  padding: 0 14px;
+  height: 44px;
+  min-width: 260px;
+  transition: border-color 0.2s;
+}
+
+.lc-currency-input-wrap:focus-within {
+  border-color: #c8953f;
+}
+
+.lc-currency-prefix {
+  font-size: 15px;
+  font-weight: 600;
+  color: #e8eaf0;
+  margin-right: 8px;
+}
+
+.lc-currency-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 500;
+  outline: none;
+  font-family: inherit;
+  width: 100%;
+}
+
+
+
+.lc-currency-suffix {
+  font-size: 12px;
+  font-weight: 700;
+  color: #72778a;
+  margin-left: 8px;
+  letter-spacing: 0.5px;
+}
+
+/* Light theme overrides for unified components */
+.dashboard-theme-light .lc-btn-edit-gold,
+.sd-theme-light .lc-btn-edit-gold {
+  border-color: #d97706;
+  color: #b45309;
+  background: #ffffff;
+}
+
+.dashboard-theme-light .lc-btn-edit-gold:hover,
+.sd-theme-light .lc-btn-edit-gold:hover {
+  background: rgba(217, 119, 6, 0.08);
+}
+
+.dashboard-theme-light .lc-btn-save-gold,
+.sd-theme-light .lc-btn-save-gold {
+  background: #d97706;
+  color: #ffffff;
+}
+
+.dashboard-theme-light .lc-btn-save-gold:hover,
+.sd-theme-light .lc-btn-save-gold:hover {
+  background: #b45309;
+}
+
+.dashboard-theme-light .lc-btn-cancel-ghost,
+.sd-theme-light .lc-btn-cancel-ghost {
+  border-color: #cbd5e1;
+  color: #475569;
+  background: #ffffff;
+}
+
+.dashboard-theme-light .lc-btn-cancel-ghost:hover,
+.sd-theme-light .lc-btn-cancel-ghost:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}
+
+.dashboard-theme-light .lc-currency-input-wrap,
+.sd-theme-light .lc-currency-input-wrap {
+  background: #ffffff;
+  border-color: #cbd5e1;
+}
+
+.dashboard-theme-light .lc-currency-prefix,
+.sd-theme-light .lc-currency-prefix {
+  color: #0f172a;
+}
+
+.dashboard-theme-light .lc-currency-input,
+.sd-theme-light .lc-currency-input {
+  color: #0f172a;
+}
+
+.dashboard-theme-light .lc-currency-suffix,
+.sd-theme-light .lc-currency-suffix {
+  color: #64748b;
+}
